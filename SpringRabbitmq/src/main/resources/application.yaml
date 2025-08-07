@@ -1,0 +1,6 @@
+spring:
+  rabbitmq:
+  host: localhost
+  port: 5672 #默认为5672
+  username: guest
+  password: guest
